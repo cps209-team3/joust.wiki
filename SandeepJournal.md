@@ -1,0 +1,1 @@
+20/03/2018 — talked a while; became afraid — 20 minutes
