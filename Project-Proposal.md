@@ -15,3 +15,23 @@ Game Play starts when the user selects single player mode or when the owner of a
 ## Sketch
 ![Sketch of Joust](https://github.com/cps209-team3/joust/blob/master/Images/JoustSketch.png)
 ## Features
+### C-Level
+* Title Screen
+* About Screen
+* Scoring
+* Difficulty Levels
+* Cheat Mode
+* Sound Effects
+* Help Screen
+* Game Save/Load
+
+### B-Level
+* Live-action
+*
+
+### A-Level
+* Multiplayer
+
+### Bonus
+*
+
