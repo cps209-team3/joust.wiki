@@ -25,11 +25,11 @@ Game Play starts when the user selects single player mode or when the owner of a
 
 ### B-Level
 * Live-action
-*
+* Collision
 
 ### A-Level
 * Multiplayer
 
 ### Bonus
-*
+* Gravity
 
