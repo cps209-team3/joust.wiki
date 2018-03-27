@@ -66,10 +66,12 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * Sound Effects
 * Help Screen
 * Game Save/Load
-* Live-action
 * Collision
 * Game Logic
 * Game Play
+
+### B-Level
+* Live-action
 
 ### A-Level
 
