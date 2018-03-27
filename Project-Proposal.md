@@ -74,12 +74,13 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * Live-action
 
 ### A-Level
-
 * Networked Multiplayer
 * Level Progression
-
-### Bonus
-
 * Cross platform
 * Level Designer
+
+### Bonus
+*
+
+
 
