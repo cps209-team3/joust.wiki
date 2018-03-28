@@ -16,5 +16,13 @@
 
 # Beta
 
+| Feature | Type | Assignee(s) | Status |
+|---------|------|-------------|--------|
+| Networked Multiplayer | Optional | | Not Started |
+
 # Release Candidate
 
+| Feature | Type | Assignee(s) | Status |
+|---------|------|-------------|--------|
+| Cross Platform | Optional | | Not Started |
+| Level Designer | Optional | | Not Started |
