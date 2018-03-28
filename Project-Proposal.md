@@ -56,7 +56,7 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 
 ## Features
 
-### C-Level
+### B-Level
 
 * Title Screen
 * About Screen
@@ -67,22 +67,17 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * Help Screen
 * Game Save/Load
 * Collision
-* Game Logic
-* Game Play
-
-### B-Level
-
 * Live-action
 
 ### A-Level
 
 * Networked Multiplayer
-* Level Progression
 
 ### Bonus
 
 * Cross platform
 * Level Designer
+* Level Progression
 
 
 
