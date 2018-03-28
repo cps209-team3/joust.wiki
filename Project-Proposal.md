@@ -62,6 +62,7 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * About Screen
 * Scoring
 * High Score Screen
+* Level Progression
 * Difficulty Levels
 * Cheat Mode
 * Sound Effects
@@ -78,7 +79,6 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 
 * Cross platform
 * Level Designer
-* Level Progression
 
 
 
