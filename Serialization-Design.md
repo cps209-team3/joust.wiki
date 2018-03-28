@@ -1,0 +1,1 @@
+Describe the format of the game file, show the file you designed for your Load unit test, and link to relevant source code files in your repo (unit test, GameController with load/save). For some inspiration on how to write this section, see section 4.3.1.3.2 of this document.
