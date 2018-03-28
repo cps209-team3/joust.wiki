@@ -1,1 +1,5 @@
-This document should list the features to be implemented, in the order that you plan to implement them. Show the team member(s) assigned to each feature.
+| Feature | Assignee |
+|-|-|
+| High Scores | someNerd |
+| Save/Load | someNerd |
+etc...
