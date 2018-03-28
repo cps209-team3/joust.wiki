@@ -69,7 +69,7 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * Help Screen
 * Game Save/Load
 * Collision
-* Live-action game play
+* Live-action Game Play
 
 ### A-Level
 
@@ -77,7 +77,7 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 
 ### Bonus
 
-* Cross platform
+* Cross Platform
 * Level Designer
 
 
