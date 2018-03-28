@@ -61,13 +61,14 @@ This program will run on Windows 10. It will incorporate a GUI using C#. This pr
 * Title Screen
 * About Screen
 * Scoring
+* High Score Screen
 * Difficulty Levels
 * Cheat Mode
 * Sound Effects
 * Help Screen
 * Game Save/Load
 * Collision
-* Live-action
+* Live-action game play
 
 ### A-Level
 
