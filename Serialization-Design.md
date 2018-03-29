@@ -1,1 +1,5 @@
-Describe the format of the game file, show the file you designed for your Load unit test, and link to relevant source code files in your repo (unit test, GameController with load/save). For some inspiration on how to write this section, see section 4.3.1.3.2 of this document.
+The Game Save file will be a text file which will be organized by class name headers. 
+
+Save/load will allow you to save the 'level' you have achieved.
+To save:
+User name, user score, level number, 
