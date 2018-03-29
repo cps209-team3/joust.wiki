@@ -5,7 +5,7 @@
 | Live-action Game Play | Required | | Not Started |
 | Collision | Required | | Not Started |
 | High Scores | Required | | Not Started |
-| Save/Load | JD EFting| | Not Started |
+| Save/Load | JD Efting| | Not Started |
 | Level Progression | Required | | Not Started |
 | Difficulty Levels | Required | | Not Started |
 | Title Screen | Required | | Not Started |
