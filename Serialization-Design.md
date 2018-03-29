@@ -1,6 +1,8 @@
-The Game Save file will be a text file which will be organized by class name headers. 
+The Game Save file will be a text file which will be organized by usernames. 
 
-Save/load will allow you to save the 'level' you have achieved.
+Sample save line:
+USERNAME, SCORE, LIVES, LEVEL
+NerdDestroyer9000, 999999, 3, 10
 
-To save:
-User name, user score, level number, 
+Source Code Links:
+https://github.com/cps209-team3/joust/blob/GameController/JoustGame/JoustModel/GameController.cs
