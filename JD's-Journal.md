@@ -5,3 +5,4 @@
 | 3/20/18 | Game idea "Joust" finalized. | 00:30 |
 | 3/26/18 | Started "features" section of proposal | 00:10 |
 | 3/27/18 | Finished proposal. Started model design | 00:45 |
+| 3/29/18 | Started work on serialization | 00:30 |
