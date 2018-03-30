@@ -8,6 +8,8 @@
 | Save/Load | Required | JD Efting| Not Started |
 | Level Progression | Required | | Not Started |
 | Difficulty Levels | Required | | Not Started |
+| Artwork | Required | | Not Started |
+| Animations | Required | | Not Started |
 | Title Screen | Required | | Not Started |
 | Cheat Mode | Required | | Not Started |
 | Help Screen | Required | | Not Started |
