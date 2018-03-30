@@ -6,8 +6,6 @@
 | Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep | Not Started |
 | Save/Load | Required | JD Efting| Not Started |
-| Level Progression | Required | | Not Started |
-| Difficulty Levels | Required | | Not Started |
 | Artwork | Required | | Not Started |
 | Animations | Required | | Not Started |
 | Title Screen | Required | | Not Started |
@@ -15,6 +13,8 @@
 | Help Screen | Required | | Not Started |
 | About Screen | Required | | Not Started |
 | Sound Effects | Required | | Not Started |
+| Level Progression | Required | | Not Started |
+| Difficulty Levels | Required | | Not Started |
 
 # Beta
 
