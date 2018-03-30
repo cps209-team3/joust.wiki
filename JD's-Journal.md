@@ -6,3 +6,4 @@
 | 3/26/18 | Started "features" section of proposal | 00:10 |
 | 3/27/18 | Finished proposal. Started model design | 00:45 |
 | 3/29/18 | Started work on serialization | 00:30 |
+| 3/30/18 | 2nd Team Meeting. Talked over specific game functions/formulas | 00:45 |
