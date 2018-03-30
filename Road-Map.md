@@ -3,7 +3,7 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Live-action Game Play | Required | | Not Started |
-| Collision | Required | | Not Started |
+| Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep | Not Started |
 | Save/Load | Required | JD Efting| Not Started |
 | Level Progression | Required | | Not Started |
