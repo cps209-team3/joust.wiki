@@ -39,7 +39,10 @@ The points are obtained by collecting eggs, killing a buzzard, killing a pteroda
 * Wave Completion - 200 points
 
 ### Difficulty Levels
+Joust progressively gets harder as the player completes more waves. The difficulty setting will just start the player at a particular wave accurately being the difficulty selected.
 
 ### Cheat Mode
+For those willing to cheat to beat our game, there will be several cheat modes to make the game easier. First, there will be a cheat mode to set an invisible platform over the lava surrounding the center-bottom platform keeping the player safe. Second, there will be an unlimited lives cheat that gives the player unlimited lives. Third, there will be a wave selection cheat that allows the player to select a certain wave.
 
 ### Computer AI
+Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly.
