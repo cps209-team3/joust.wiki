@@ -1,5 +1,5 @@
 # Joust Game Specification
-This document contains the specifications of our Joust game. Joust is played by moving a knight on an ostrich left, right, and flapping its wings. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact; otherwise, the player will lose a life. By destroying all enemies in the wave, the player progresses to the next wave.
+This document contains the specifications of our Joust game. Joust is played by moving a knight on an ostrich left, right, and up. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact. If the player's lance is lower than the enemies, the player will lose a life. Upon losing a life, the player will respawn on the many respawn platforms if he still has a life left. Losing all his lives, the player will lost the game. By destroying all enemies in the wave, the player progresses to the next wave. The player starts at wave 0 and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0 the goal being to collect the most points.
 
 ### GUI Objects
 The player controls the knight on an ostrich. The controls are given in the next heading.
