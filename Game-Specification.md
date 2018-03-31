@@ -22,6 +22,9 @@ Platforms are placed throughout the map in the sky. A default platform will alwa
 ###
 ![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/platform.png)
 
+### Art Style
+The art style is based off of the Joust arcade game from 1982. The 2D sprites were recreated based off of the sprites from the 1982 Joust game. Animations will be given to the player, buzzards, and pterodactyls.
+
 ### Story
 Welcome to Joust. On earth in the year 2050, the evil dictator Mik Gnoj Nu of North Aerok carried out a mass nuclear-holocaust of the planet earth, leaving nature to crumble. With lava pits opening up everywhere and reanimated dinosaurs now ruling the planet with their radiation-enhanced intellect and power, you and your mutated flying ostrich Ralph travel the hellscape searching and saving the last vestiges of humanity.
 
