@@ -1,1 +1,45 @@
-Lorem ipsum
+# Joust Game Specification
+This document contains the specifications of our Joust game. Joust is played by moving a knight on an ostrich left, right, and flapping its wings. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact; otherwise, the player will lose a life. By destroying all enemies in the wave, the player progresses to the next wave.
+
+### GUI Objects
+The player controls the knight on an ostrich. The controls are given in the next heading.
+###
+![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/player.png)
+###
+The enemy of the player rides a buzzard. The buzzards move randomly around the map defaulting at a hover above the platforms.
+###
+![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/buzzard.png)
+###
+When a buzzard is defeated, the enemy riding will turn into an egg and fall onto a platform. Eggs can be collected for points. After a while if an egg is never collected, an enemy will hatch from the egg and a buzzard will come and pick him up.
+###
+![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/egg.png)
+###
+Pterodactyls spawn when the player has taken too long to defeat all the buzzards in a wave. They are able to thrust themselves at the player when close and are difficult to destroy.
+###
+![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/pterodactyl.png)
+###
+Platforms are placed throughout the map in the sky. A default platform will always be present in the bottom center of the map. Some platforms have respawn points that will bring back the fallen player or bring new buzzards.
+###
+![Player Image](https://github.com/cps209-team3/joust/blob/master/Images/platform.png)
+
+### Game Controls
+The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up.
+
+* Left - Pressing the A or left arrow key
+* Right - Pressing the D or right arrow key
+* Up - Pressing the W or up arrow key
+* Down - Gravity
+
+### Scoring
+The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When multiple eggs are collected in succession within a time limit, an additional 250 points will be added to the previous eggs points. The time limit between collecting another egg is 5 seconds. Basically a multiplier is applied to the base number of points (250 points) starting at times one (1x) and increasing by one every succession of egg collections.
+
+* Eggs - 250 points * multiplier (increase multiplier on succession)
+* Buzzard - 500 points
+* Pterodactyl - 1000 points
+* Wave Completion - 200 points
+
+### Difficulty Levels
+
+### Cheat Mode
+
+### Computer AI
