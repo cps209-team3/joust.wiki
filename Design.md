@@ -6,4 +6,4 @@
 
 #Graphics
 
-• [Graphics: Alpha](https://github.com/cps209-team3/joust/wiki/High-Score-Design)
+• [Graphics: Alpha](https://github.com/cps209-team3/joust/wiki/Game-Specification)
