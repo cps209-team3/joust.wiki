@@ -42,20 +42,21 @@ The user controls a knight riding on an ostrich. The ostrich, by input, can move
 * Down - Gravity
 
 ### Scoring
-The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When multiple eggs are collected in succession within a time limit, an additional 250 points will be added to the previous egg's points. The time limit between collecting another egg is 5 seconds. Basically a multiplier is applied to the base number of points (250 points) starting at times one (1x) and increasing by one every succession of egg collections.
+The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, killing another ostrich and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When two eggs are collected within five seconds of each other, an egg point multiplier, which is initially set to one, is increased by one and applied to the last egg collected. This multiplier can increase multiple times, but will never surpass four. After five seconds pass without an egg being collected, the multiplier resets to one. 
 
-* Eggs - 250 points * multiplier (increase multiplier on succession)
+* Eggs - 250 points * eggPointMultiplier
 * Buzzard - 500 points
 * Pterodactyl - 1000 points
+* Ostrich - 2000 points
 * Wave Completion - 200 points
 
 ### Difficulty Levels
-Joust progressively gets harder as the player completes more waves. The difficulty setting will just start the player at a particular wave accurately being the difficulty selected. A wave is made more difficult by changing the frequency of and amount of buzzard spawns at the beginning of the wave. Pterodactyls will also spawn sooner as well as more of them in more difficult waves.
+Joust progressively gets harder as the player completes more waves. The difficulty setting will start the player at a particular wave that represents the difficulty selected. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses.
 
 ### Cheat Mode
-For those willing to cheat to beat our game, there will be several cheat modes to make the game easier. First, there will be a cheat mode to set an invisible platform over the lava surrounding the center-bottom platform keeping the player safe. Second, there will be an unlimited lives cheat that gives the player unlimited lives. Third, there will be a wave selection cheat that allows the player to select a certain wave.
+For those willing to cheat to beat our game, there will be a cheat mode to make the game easier. Cheat mode can be turned on with a toggle switch that will appear on the screens used to start a multiplayer and single player game. When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
 
-### Computer AI
+### Artificial Intelligence
 Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly. The buzzards that have fled when defeated must be aware of eggs that have hatched into enemies and go pick them up.
 
 ### Technical Description
