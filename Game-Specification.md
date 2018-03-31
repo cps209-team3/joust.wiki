@@ -31,7 +31,7 @@ However, the evil Un still has his evil lackeys (all named Mik) flying about on 
 Joust is played by moving a knight on an ostrich left, right, and up. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact. If the player's lance is lower than the enemies, the player will lose a life. Upon losing a life, the player will respawn on the many respawn platforms if he still has a life left. The player starts with 5 lives. Losing all his lives, the player will lose the game. By destroying all enemies in the wave, the player progresses to the next wave. The player starts at wave 0 and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0 the goal being to collect the most points. Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map. It is also in discussion whether or not the points and lives are shared or separate in regards to all the players.
 
 ### Game Controls
-The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. The acceleration while changing the velocity is 1375 pixels per second squared.
+The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. The acceleration while changing the velocity is 1375 pixels per second squared.
 
 * Left - Pressing the A or left arrow key
 * Right - Pressing the D or right arrow key
@@ -47,10 +47,13 @@ The points are obtained by collecting eggs, killing a buzzard, killing a pteroda
 * Wave Completion - 200 points
 
 ### Difficulty Levels
-Joust progressively gets harder as the player completes more waves. The difficulty setting will just start the player at a particular wave accurately being the difficulty selected.
+Joust progressively gets harder as the player completes more waves. The difficulty setting will just start the player at a particular wave accurately being the difficulty selected. A wave is made more difficult by changing the frequency of and amount of buzzard spawns at the beginning of the wave. Pterodactyls will also spawn sooner as well as more of them in more difficult waves.
 
 ### Cheat Mode
 For those willing to cheat to beat our game, there will be several cheat modes to make the game easier. First, there will be a cheat mode to set an invisible platform over the lava surrounding the center-bottom platform keeping the player safe. Second, there will be an unlimited lives cheat that gives the player unlimited lives. Third, there will be a wave selection cheat that allows the player to select a certain wave.
 
 ### Computer AI
-Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly.
+Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly. The buzzards that have fled when defeated must be aware of eggs that have hatched into enemies and go pick them up.
+
+### Technical Description
+The game will be available to Windows machines. It is under discussion what cross-platform machines will also be able to run the game.
