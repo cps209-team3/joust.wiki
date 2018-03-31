@@ -28,7 +28,7 @@ Welcome to Joust. On earth in the year 2050, the evil dictator Mik Gnoj Nu of No
 However, the evil Un still has his evil lackeys (all named Mik) flying about on their evil mutated buzzards trying to subjugate all survivors with pterodactyls making their day even worse. As the hero of our story, it's your duty to end North Aerok's reign of terror by traversing danger-fraught levels, each with more enemies than the last all the while breaking the dropped eggs before they hatch into more trouble. Can you bring earth back from this radical nightmare?
 
 ### Game Controls
-The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up.
+The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. The acceleration while changing the velocity is 1375 pixels per second squared.
 
 * Left - Pressing the A or left arrow key
 * Right - Pressing the D or right arrow key
@@ -36,7 +36,7 @@ The user controls a knight riding on an ostrich. The ostrich, by input, can move
 * Down - Gravity
 
 ### Scoring
-The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When multiple eggs are collected in succession within a time limit, an additional 250 points will be added to the previous eggs points. The time limit between collecting another egg is 5 seconds. Basically a multiplier is applied to the base number of points (250 points) starting at times one (1x) and increasing by one every succession of egg collections.
+The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When multiple eggs are collected in succession within a time limit, an additional 250 points will be added to the previous egg's points. The time limit between collecting another egg is 5 seconds. Basically a multiplier is applied to the base number of points (250 points) starting at times one (1x) and increasing by one every succession of egg collections.
 
 * Eggs - 250 points * multiplier (increase multiplier on succession)
 * Buzzard - 500 points
