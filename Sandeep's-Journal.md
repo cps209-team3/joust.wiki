@@ -2,4 +2,4 @@
 21/03/2018 — created the overview part of the proposal — **10 minutes**  
 21/03/2018 — listed out personal basic game req's for the team to edit for planning — **5 min**  
 27/03/2018 — worked on presentation and talked and planned out modeling — **50 min**  
-3/30/2018 - 2nd Team Meeting. Talked over specific game functions/formulas - **45 min**  
+30/03/2018 — 2nd Team Meeting. Talked over specific game functions/formulas — **45 min**  
