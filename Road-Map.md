@@ -8,10 +8,10 @@
 | Save/Load | Required | JD Efting| Not Started |
 | Artwork | Required | Clayton Cockrell | Not Started |
 | Animations | Required | Clayton Cockrell | Not Started |
-| Title Screen | Sandeep Kattepogu | | Not Started |
+| Title Screen | Required | Sandeep Kattepogu | Not Started |
 | Cheat Mode | Required | | Not Started |
-| Help Screen | Sandeep Kattepogu | | Not Started |
-| About Screen | Sandeep Kattepogu | | Not Started |
+| Help Screen | Required | Sandeep Kattepogu | Not Started |
+| About Screen | Required | Sandeep Kattepogu | Not Started |
 | Sound Effects | Required | | Not Started |
 | Level Progression | Required | | Not Started |
 | Difficulty Levels | Required | | Not Started |
