@@ -1,0 +1,1 @@
+• [Sandeep's Journal](https://github.com/cps209-team3/joust/wiki/Sandeep's-Journal)
