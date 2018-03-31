@@ -2,4 +2,5 @@
 |------|------|------|
 | 3/20 | Resolved the game we were going to make. | 30 mins |
 | 3/26 | Drew a basic frame of the Joust game. | 1 hr |
+| 3/30 | Discussed some game specifications in team meeting | 45 mins |
 | 3/30 | Wrote the Game Specifications document and made the game sprites in the document | 2 hrs |
