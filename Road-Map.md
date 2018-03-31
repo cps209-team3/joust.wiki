@@ -7,7 +7,7 @@
 | High Scores | Required | Sandeep | Not Started |
 | Save/Load | Required | JD Efting| Not Started |
 | Artwork | Required | Clayton Cockrell | Not Started |
-| Animations | Required | | Not Started |
+| Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | | Not Started |
 | Cheat Mode | Required | | Not Started |
 | Help Screen | Required | | Not Started |
