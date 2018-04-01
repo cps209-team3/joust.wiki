@@ -5,3 +5,4 @@
 | 3/27/18 | Started Object Model | 1:00 |
 | 3/28/18 | Added to Object Model, setup Road Map wiki page | 0:45 |
 | 3/31/18 | Worked on Game Specification wiki page | 0:30 |
+| 4/1/18 | Worked on Game Specification wiki page | 1:00 |
