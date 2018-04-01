@@ -34,13 +34,19 @@ However, the evil Un still has his evil lackeys (all named Mik) flying about on 
 In Joust, you control an ostrich mounted by a knight holding a lance. The goal is to survive waves of enemies and earn as many points as possible by defeating all enemies. You defeat an enemy when your lance is higher than your opponent's lance when you collide with that enemy. However, if your lance is beneath your opponent's lance, you will be defeated.
 
 ### Player Lives
-Players start with three lives. For every 10,000 points a player earns, that player will receive another life. When a player is defeated, that player will lose one life and respawn at a random respawn platform.
+Players start with three lives. For every 10,000 points a player earns, that player will receive another life. When a player is defeated, that player will lose one life and re-spawn at a random spawn platform.
+
+### Level Design
+Each level will contain a base platform at the bottom of the screen. On either side of the base platform is a lava pit that consumes any bird or egg it touches. There will be several smaller platforms above the base platform. The base platform and about half of the other platforms will be spawn platforms. Birds can land on the platforms and walk on them.
+
+### Buzzard Death
+When a buzzard dies, it will drop an egg from its last location with its last speed and direction. If the egg hits a platform it will lose all momentum and remain stationary. If a player touches an egg, he will collect it for points. If the egg is not collected within ten seconds, it will hatch into a new rider. A new buzzard will spawn from a spawn platform and fly to the rider. The rider will mount the buzzard and the player will have to defeat it again.
 
 ### Single Player
 In single player mode, the game will run on the local computer (Internet connectivity is not required for single player).
 
 ### Multiplayer
-Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map.
+Multiplayer will require internet connectivity. Up to ten players can connect to a single server and compete with each other for survival and points.
 
 ### Game Controls
 Each ostrich can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. A single wing flap will increase the ostrich's upward acceleration by 1375 pixels per second squared for the duration of the wing flap.
