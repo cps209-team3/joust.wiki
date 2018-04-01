@@ -31,7 +31,17 @@ Welcome to Joust. On earth in the year 2050, the evil dictator Mik Gnoj Nu of No
 However, the evil Un still has his evil lackeys (all named Mik) flying about on their evil mutated buzzards trying to subjugate all survivors with pterodactyls making their day even worse. As the hero of our story, it's your duty to end North Aerok's reign of terror by traversing danger-fraught levels, each with more enemies than the last all the while breaking the dropped eggs before they hatch into more trouble. Can you bring earth back from this radical nightmare?
 
 ### Gameplay
-Joust is played by moving a knight on an ostrich left, right, and up. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact. If the player's lance is lower than the enemies, the player will lose a life. Upon losing a life, the player will respawn on the many respawn platforms if he still has a life left. The player starts with three lives. Losing all his lives, the player will lose the game. By destroying all enemies in the wave, the player progresses to the next wave. The player starts at wave 0 and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0 the goal being to collect the most points. Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map. It is also in discussion whether or not the points and lives are shared or separate in regards to all the players.
+Joust is played by moving a knight on an ostrich left, right, and up. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact. If the player's lance is lower than the enemies, the player will lose a life. By destroying all enemies in the wave, the player progresses to the next wave.
+
+### Player Lives
+If the player's lance is lower than the enemies, the player will lose a life. Upon losing a life, the player will respawn on the many respawn platforms if he still has a life left. The player starts with five lives. Losing all his lives, the player will lose the game.
+
+### Singleplayer
+In singleplayer mode, the game will run on the local computer (Internet connectivity is not required for singleplayer). The user controls one player trying to collect the most points and completing waves.
+
+
+### Multiplayer
+Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map. It is also in discussion whether or not the points and lives are shared or separate in regards to all the players.
 
 ### Game Controls
 The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. The acceleration while changing the velocity is 1375 pixels per second squared.
@@ -50,8 +60,8 @@ The points are obtained by collecting eggs, killing a buzzard, killing a pteroda
 * Ostrich - 2000 points
 * Wave Completion - 200 points
 
-### Difficulty Levels
-Joust progressively gets harder as the player completes more waves. The difficulty setting will start the player at a particular wave that represents the difficulty selected. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses.
+### Level Progression
+Joust progressively gets harder as the player completes more waves. The difficulty setting will start the player at a particular wave that represents the difficulty selected. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0 the goal being to collect the most points.
 
 ### Cheat Mode
 For those willing to cheat to beat our game, there will be a cheat mode to make the game easier. Cheat mode can be turned on with a toggle switch that will appear on the screens used to start a multiplayer and single player game. When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
