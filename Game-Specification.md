@@ -46,7 +46,7 @@ When a buzzard dies, it will drop an egg from its last location with its last sp
 In single player mode, the game will run on the local computer (Internet connectivity is not required for single player).
 
 ### Multiplayer
-Multiplayer will require internet connectivity. Up to ten players can connect to a single server and compete with each other for survival and points.
+Multiplayer will require internet connectivity. Up to ten players can connect to a single server simultaneously and compete with each other for survival and points.
 
 ### Game Controls
 Each ostrich can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. A single wing flap will increase the ostrich's upward acceleration by 1375 pixels per second squared for the duration of the wing flap.
@@ -87,7 +87,7 @@ The single player start game screen has a start game button and a cheat mode tog
 The multiplayer screen will have a text box for the user to enter the IP address of the server he wishes to connect to. Once the IP has been entered, the player can click the connect button to connect to the server. If there is already a game in progress on the server or the server is offline, the user will not be able to join. Otherwise, the player will join the server and the multiplayer start game screen will be displayed. 
 
 ### Multiplayer Start Game Screen
-The first player to join the server will be the host. The multiplayer start game screen will display a cheat mode toggle switch and a start game button to the host only. The host can also choose what difficulty to start the game at with a text box. Non-hosts can leave the server or wait for the host to start the game. The start game button will take each player on the server to the game itself. A maximum of ten players can connect to a server simultaneously.
+The first player to join the server will be the host. The multiplayer start game screen will display a cheat mode toggle switch and a start game button to the host only. The host can also choose what difficulty to start the game at with a text box. Non-hosts can leave the server or wait for the host to start the game. The start game button will take each player on the server to the game itself.
 
 ### Help Screen
 This screen will have a slideshow that shows helpful information to inform the player about how to play and win the game. There will be a button to show the previous slide and one to show the next slide.
