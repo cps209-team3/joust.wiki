@@ -46,7 +46,10 @@ When a buzzard dies, it will drop an egg from its last location with its last sp
 In single player mode, the game will run on the local computer (Internet connectivity is not required for single player).
 
 ### Multiplayer
-Multiplayer will require internet connectivity. Up to ten players can connect to a single server simultaneously and compete with each other for survival and points.
+Multiplayer will require internet connectivity. Up to ten players can connect to a single server simultaneously and compete with each other for survival and points. After every wave of multiplayer mode, the highest three scores for the current game will be shown to all players.
+
+### Heads Up Display
+The HUD (Heads Up Display) will be shown on the base platform for each player. It will show the players current score and number of lives.
 
 ### Game Controls
 Each ostrich can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. A single wing flap will increase the ostrich's upward acceleration by 1375 pixels per second squared for the duration of the wing flap.
