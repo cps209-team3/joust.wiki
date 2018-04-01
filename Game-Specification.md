@@ -31,20 +31,19 @@ Welcome to Joust. On earth in the year 2050, the evil dictator Mik Gnoj Nu of No
 However, the evil Un still has his evil lackeys (all named Mik) flying about on their evil mutated buzzards trying to subjugate all survivors with pterodactyls making their day even worse. As the hero of our story, it's your duty to end North Aerok's reign of terror by traversing danger-fraught levels, each with more enemies than the last all the while breaking the dropped eggs before they hatch into more trouble. Can you bring earth back from this radical nightmare?
 
 ### Gameplay
-Joust is played by moving a knight on an ostrich left, right, and up. The player is to attack buzzards with enemies on them by having his lance higher than the enemies when in contact. If the player's lance is lower than the enemies, the player will lose a life. By destroying all enemies in the wave, the player progresses to the next wave.
+In Joust, you control an ostrich mounted by a knight holding a lance. The goal is to survive waves of enemies and earn as many points as possible by defeating all enemies. You defeat an enemy when your lance is higher than your opponent's lance when you collide with that enemy. However, if your lance is beneath your opponent's lance, you will be defeated.
 
 ### Player Lives
-If the player's lance is lower than the enemies, the player will lose a life. Upon losing a life, the player will respawn on the many respawn platforms if he still has a life left. The player starts with five lives. Losing all his lives, the player will lose the game.
+Players start with three lives. For every 10,000 points a player earns, that player will receive another life. When a player is defeated, that player will lose one life and respawn at a random respawn platform.
 
-### Singleplayer
-In singleplayer mode, the game will run on the local computer (Internet connectivity is not required for singleplayer). The user controls one player trying to collect the most points and completing waves.
-
+### Single Player
+In single player mode, the game will run on the local computer (Internet connectivity is not required for single player).
 
 ### Multiplayer
-Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map. It is also in discussion whether or not the points and lives are shared or separate in regards to all the players.
+Multiplayer will also be an option. It is still in discussion about how many players will be allowed. In multiplayer mode, all players will be able to see all other players as they move across the map.
 
 ### Game Controls
-The user controls a knight riding on an ostrich. The ostrich, by input, can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. The acceleration while changing the velocity is 1375 pixels per second squared.
+Each ostrich can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. A single wing flap will increase the ostrich's upward acceleration by 1375 pixels per second squared for the duration of the wing flap.
 
 * Left - Pressing the A or left arrow key
 * Right - Pressing the D or right arrow key
@@ -60,14 +59,41 @@ The points are obtained by collecting eggs, killing a buzzard, killing a pteroda
 * Ostrich - 2000 points
 * Wave Completion - 200 points
 
+A player's total points can be found with this formula:
+wavesCompleted * 200 + ostrichesDefeated * 2000 + pterodactylsDefeated * 1000 + buzzardsDefeated * 500 + oneMultiplierEggs + twoMultiplierEggs * 2 + threeMultiplierEggs * 3 + fourMultiplierEggs * 4
+
 ### Level Progression
-Joust progressively gets harder as the player completes more waves. The difficulty setting will start the player at a particular wave that represents the difficulty selected. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0 the goal being to collect the most points.
+Joust progressively gets harder as the player completes more waves. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 (unless they select another difficulty) and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0. Every fifth wave will be an egg wave. Egg waves have no enemies and only contain a large amount of eggs for players to collect. Pterodactyls will start to spawn after the first egg wave.
+
+### Title Screen
+The first screen seen by players when they load the game will be the title screen. The title screen will have four buttons. The first button will take the player to the single player screen. The second will lead to the multiplayer screen. The third will display the help screen. The last button will show the about screen. Every screen except the title screen will have a button in the bottom left corner that will take the player to the previous screen.
+
+### Single Player Screen
+The single player screen will have a button to show the load game screen, and another button to display the single player start game screen.
+
+### Load Game Screen
+The load game screen has a list of previously saved games. Once a saved game is selected, the player can click on the load button in the bottom right corner of the screen. This button takes the player to the single player start game screen.
+
+### Single Player Start Game Screen
+The single player start game screen has a start game button and a cheat mode toggle switch. The cheat switch turns cheat mode on and off. There will also be a difficulty text box for the user to enter the stage he wishes to start at. The difficulty is set to 0 by default. The start game button will take the player to the game itself. The game will either be a new game or a loaded game, depending on what the user selected. Loaded games will start after a three second countdown to allow the user to orient himself.
+
+### Multiplayer Screen
+The multiplayer screen will have a text box for the user to enter the IP address of the server he wishes to connect to. Once the IP has been entered, the player can click the connect button to connect to the server. If there is already a game in progress on the server or the server is offline, the user will not be able to join. Otherwise, the player will join the server and the multiplayer start game screen will be displayed. 
+
+### Multiplayer Start Game Screen
+The first player to join the server will be the host. The multiplayer start game screen will display a cheat mode toggle switch and a start game button to the host only. The host can also choose what difficulty to start the game at with a text box. Non-hosts can leave the server or wait for the host to start the game. The start game button will take each player on the server to the game itself. A maximum of ten players can connect to a server simultaneously.
+
+### Help Screen
+This screen will have a slideshow that shows helpful information to inform the player about how to play and win the game. There will be a button to show the previous slide and one to show the next slide.
+
+### About Screen
+This screen will credit the programmers who worked on the game.
 
 ### Cheat Mode
-For those willing to cheat to beat our game, there will be a cheat mode to make the game easier. Cheat mode can be turned on with a toggle switch that will appear on the screens used to start a multiplayer and single player game. When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
+When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
 
 ### Artificial Intelligence
-Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly. The buzzards that have fled when defeated must be aware of eggs that have hatched into enemies and go pick them up.
+Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default, moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly.
 
 ### Technical Description
 The game will be available to Windows machines. It is under discussion what cross-platform machines will also be able to run the game.
