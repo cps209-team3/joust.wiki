@@ -1,7 +1,7 @@
 The Game Save file will be a text file which will be organized by usernames. 
 
 Sample save line:  
-USERNAME, SCORE, LIVES, LEVEL  
+USERNAME, SCORE, LIVES, STAGE  
 NerdDestroyer9000, 999999, 3, 10
 
 Source Code Links:
