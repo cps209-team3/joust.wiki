@@ -26,5 +26,5 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Cross Platform | Optional | | Not Started |
+| Cross Platform | Optional | All | Not Started |
 | Level Designer | Optional | Jacob Franklin | Not Started |
