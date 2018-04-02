@@ -1,8 +1,9 @@
-The Game Save file will be a text file organized by save dates. 
-Each save will be a separate line starting with the date and ending with a new line character.
+Each save of the game will be in a separate { Save [yyyy]-[mm]-[dd]-[hh]-[ss].txt } file.
+The user will be able to select a file to load from based on the time stamp. 
 
 Sample save line:  
-{saveDate} Player: [score, lives, stage, playerPos] WorldObjects: [platforms: (int)numOfPlats, (point)coords, (bool)respawn], [Entities: (int)numOfEnts, (string)type, (point)coords, (double)speed, (double)angle]
+Player: [score, lives, stage, playerPos] 
+WorldObjects: [platforms: (int)numOfPlats, (point)coords, (bool)respawn], [Entities: (int)numOfEnts, (string)type, (point)coords, (double)speed, (double)angle]
 
 Source Code Links:
 [Save/Load Methods and Unit tests]  
