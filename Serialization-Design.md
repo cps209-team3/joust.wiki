@@ -5,5 +5,5 @@ Sample save line:
 {saveDate} Player: [score, lives, stage, playerPos] WorldObjects: [platforms: (int)numOfPlats, (point)coords, (bool)respawn], [Entities: (int)numOfEnts, (string)type, (point)coords, (double)speed, (double)angle]
 
 Source Code Links:
-[Save/Load Methods and Unit tests]
+[Save/Load Methods and Unit tests]  
 https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
