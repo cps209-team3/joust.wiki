@@ -9,22 +9,22 @@
 | Artwork | Required | Clayton Cockrell | Not Started |
 | Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | Sandeep Kattepogu | Not Started |
-| Cheat Mode | Required | | Not Started |
+| Cheat Mode | Required | Jacob Franklin | Not Started |
 | Help Screen | Required | Sandeep Kattepogu | Not Started |
 | About Screen | Required | Sandeep Kattepogu | Not Started |
 | Sound Effects | Required | Sandeep Kattepogu | Not Started |
-| Level Progression | Required | | Not Started |
-| Difficulty Levels | Required | | Not Started |
+| Level Progression | Required | Jacob Franklin | Not Started |
+| Difficulty Levels | Required | Jacob Franklin | Not Started |
 
 # Beta
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Networked Multiplayer | Optional | | Not Started |
+| Networked Multiplayer | Optional | All | Not Started |
 
 # Release Candidate
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Cross Platform | Optional | | Not Started |
-| Level Designer | Optional | | Not Started |
+| Level Designer | Optional | Jacob Franklin | Not Started |
