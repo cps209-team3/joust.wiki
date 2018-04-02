@@ -1,4 +1,5 @@
-The Game Save file will be a text file which will be organized by usernames. 
+The Game Save file will be a text file organized by usernames. 
+Players will be able to save multiple files under one username. 
 
 Sample save line:  
 USERNAME
