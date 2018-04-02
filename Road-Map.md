@@ -12,7 +12,7 @@
 | Cheat Mode | Required | | Not Started |
 | Help Screen | Required | Sandeep Kattepogu | Not Started |
 | About Screen | Required | Sandeep Kattepogu | Not Started |
-| Sound Effects | Required | | Not Started |
+| Sound Effects | Required | Sandeep Kattepogu | Not Started |
 | Level Progression | Required | | Not Started |
 | Difficulty Levels | Required | | Not Started |
 
