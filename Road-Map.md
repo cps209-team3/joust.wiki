@@ -4,7 +4,7 @@
 |---------|------|-------------|--------|
 | Game Logic | Required | Jacob Franklin | Not Started |
 | Collision | Required | JD Efting | Not Started |
-| High Scores | Required | Sandeep | Not Started |
+| High Scores | Required | Sandeep Kattepogu | Not Started |
 | Save/Load | Required | JD Efting| Not Started |
 | Artwork | Required | Clayton Cockrell | Not Started |
 | Animations | Required | Clayton Cockrell | Not Started |
