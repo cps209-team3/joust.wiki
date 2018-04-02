@@ -8,3 +8,5 @@
 | 3/29/18 | Started work on serialization | 00:30 |
 | 3/30/18 | 2nd Team Meeting. Talked over specific game functions/formulas | 00:45 |
 | 3/31/18 | Continued progress on serialization design. Defined a "PlayerStats" class necessary for serialization. | 00:30 |
+| 4/1/18 | Serialization progress | 1:00 |
+| 4/2/18 | Finish Serialization design |1:00 |
