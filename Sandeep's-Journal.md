@@ -4,4 +4,6 @@
 27/03/2018 — worked on presentation and talked and planned out modeling — **50 min**  
 30/03/2018 — 2nd Team Meeting. Talked over specific game functions/formulas — **45 min**  
 31/03/2018 — skeleton high score class — **90 min**  
-01/04/2018 — learned how to actually upload files and uploaded the skeleton — **30 min**  
+01/04/2018 — learned how to actually upload files and uploaded the skeleton — **30 min** 
+
+**running total:  250 minutes (4 hrs, 10 minutes) **  
