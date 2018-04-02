@@ -16,7 +16,6 @@
 | About Screen | Required | Sandeep Kattepogu | Not Started |
 | Sound Effects | Required | Sandeep Kattepogu | Not Started |
 | Level Progression | Required | Jacob Franklin | Not Started |
-| Difficulty Levels | Required | Jacob Franklin | Not Started |
 
 # Beta
 
