@@ -27,5 +27,5 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Cross Platform | Optional | All | Not Started |
-| Level Designer | Optional | Jacob Franklin | Not Started |
+| Cross Platform | Optional | JD Efting, Clayton Cockrell | Not Started |
+| Level Designer | Optional | Jacob Franklin, Sandeep Kattepogu | Not Started |
