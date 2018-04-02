@@ -6,4 +6,4 @@
 31/03/2018 — skeleton high score class — **90 min**  
 01/04/2018 — learned how to actually upload files and uploaded the skeleton — **30 min** 
 
-**running total:  250 minutes (4 hrs, 10 minutes) **  
+__running total:  250 minutes (4 hrs, 10 minutes)__  
