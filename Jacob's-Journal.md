@@ -6,3 +6,5 @@
 | 3/28/18 | Added to Object Model, setup Road Map wiki page | 0:45 |
 | 3/31/18 | Worked on Game Specification wiki page | 0:30 |
 | 4/1/18 | Worked on Game Specification wiki page | 1:00 |
+| 4/1/18 | Finished Object Model and started fixing conflicts | 1:30 |
+| 4/2/18 | Finished fixing conflicts and created class diagram | 1:30 |
