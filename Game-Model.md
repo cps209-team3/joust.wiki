@@ -1,6 +1,9 @@
 Class Diagram:
 https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/ClassDiagram.cd
 
+Image:
+![Class Diagram](https://github.com/cps209-team3/joust/blob/master/Images/ClassDiagram.png)
+
 ### GameController
 This class will be instantiated by the view. The view will use its instance of GameController to make changes to the Model.
 
