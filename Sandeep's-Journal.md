@@ -6,5 +6,6 @@
 31/03/2018 — skeleton high score class — **90 min**  
 01/04/2018 — learned how to actually upload files and uploaded the skeleton — **30 min** 
 02/04/2018 — made some more necessary changes to the skeleton — **30 min** 
+04/04/2018 — talked with team about work for the alpha in class — **20 min** 
 
-running total:  280 minutes (4 hrs, 40 minutes)  
+running total:  300 minutes (5 hrs, 0 minutes)  
