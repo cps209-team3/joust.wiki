@@ -2,7 +2,7 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Base Level | Required | JD Efting | Not Started |
+| Base Map | Required | JD Efting | Not Started |
 | Player Controls | Required | Jacob Franklin | Not Started |
 | Artificial Intelligence | Required | Clayton Cockrell | Not Started |
 | Collision | Required | JD Efting | Not Started |
