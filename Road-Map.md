@@ -4,7 +4,7 @@
 |---------|------|-------------|--------|
 | Base Level | Required | JD Efting | Not Started |
 | Player Controls | Required | Jacob Franklin | Not Started |
-| Artificial Intelligence | Required | Jacob Franklin, Clayton Cockrell | Not Started |
+| Artificial Intelligence | Required | Clayton Cockrell | Not Started |
 | Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep Kattepogu | Not Started |
 | Save/Load | Required | JD Efting| Not Started |
