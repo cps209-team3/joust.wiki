@@ -8,6 +8,6 @@
 02/04/2018 — made some more necessary changes to the skeleton — **30 min**  
 04/04/2018 — talked with team about work for the alpha in class — **20 min**  
 04/04/2018 — used design feedback to rework high score classes — **50 min**  
-05/04/2018 — worked on programming the high score manager — **60 min**  
+05/04/2018 — worked on programming the high score manager — **120 min**  
 
-running total:  410 minutes (6 hrs, 50 minutes)  
+running total:  470 minutes (7 hrs, 50 minutes)  
