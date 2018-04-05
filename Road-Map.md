@@ -3,7 +3,7 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Base Map | Required | JD Efting | Not Started |
-| Player Controls | Required | Jacob Franklin | Not Started |
+| Player Behavior | Required | Jacob Franklin | Not Started |
 | Enemy Behavior | Required | Clayton Cockrell | Not Started |
 | Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep Kattepogu | Not Started |
