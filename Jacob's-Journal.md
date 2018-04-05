@@ -9,4 +9,5 @@
 | 4/1/18 | Finished Object Model and started fixing conflicts | 1:30 |
 | 4/2/18 | Finished fixing conflicts for Object Model | 1:00 |
 | 4/2/18 | Fixed some errors in High Scores, created class diagram, finished Game Design wiki page | 2:00 |
-| 4/5/18 | Adjusted game model based on design feedback | 1:00 |
+| 4/4/18 | Adjusted game model based on design feedback | 1:00 |
+| 4/5/18 | Added Level.cs and Base.cs | 0:15 |
