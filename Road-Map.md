@@ -3,12 +3,12 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Base Map | Required | JD Efting | Not Started |
-| Player Behavior | Required | Jacob Franklin | Not Started |
+| Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | Not Started |
 | Collision | Required | JD Efting | Not Started |
-| High Scores | Required | Sandeep Kattepogu | Not Started |
-| Save/Load | Required | JD Efting| Not Started |
-| Artwork | Required | Clayton Cockrell | Not Started |
+| High Scores | Required | Sandeep Kattepogu | In Progress |
+| Save/Load | Required | JD Efting| In Progress |
+| Artwork | Required | Clayton Cockrell | In Progress |
 | Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | Sandeep Kattepogu | Not Started |
 | Cheat Mode | Required | Jacob Franklin | Not Started |
