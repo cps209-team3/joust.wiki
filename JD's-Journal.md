@@ -10,3 +10,4 @@
 | 3/31/18 | Continued progress on serialization design. Defined a "PlayerStats" class necessary for serialization. | 00:30 |
 | 4/1/18 | Serialization progress | 1:00 |
 | 4/2/18 | Finish Serialization design |1:00 |
+| 4/6/18 | Refined serialization unit tests | 1:00 |
