@@ -12,4 +12,4 @@
 | 4/4/18 | Adjusted game model based on design feedback | 1:00 |
 | 4/5/18 | Added Level.cs and Base.cs | 0:15 |
 | 4/5/18 | Started on Player Behavior and re-added Base and Level | 0:15 |
-| 4/6/18 | Some more setup for Player Behavior | 2:45 |
+| 4/6/18 | Some more setup for Player Behavior | 3:05 |
