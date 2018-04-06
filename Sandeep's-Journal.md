@@ -10,4 +10,4 @@
 04/04/2018 — used design feedback to rework high score classes — **50 min**  
 05/04/2018 — worked on programming the high score manager — **170 min**  
 
-running total:  520 minutes (8 hrs, 40 minutes)  
+running total:  580 minutes (9 hrs, 40 minutes)  
