@@ -14,3 +14,4 @@
 | 4/5/18 | Started on Player Behavior and re-added Base and Level | 0:15 |
 | 4/6/18 | Some more setup for Player Behavior | 3:05 |
 | 4/7/18 | Added a factory for WorldObjects | 1:45 |
+| 4/7/18 | Started state machine for ostrich | 2:00 |
