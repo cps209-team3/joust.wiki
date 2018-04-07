@@ -9,6 +9,6 @@
 04/04/2018 — talked with team about work for the alpha in class — **20 min**  
 04/04/2018 — used design feedback to rework high score classes — **50 min**  
 05/04/2018 — worked on programming the high score manager — **230 min**  
-06/04/2018 — worked on programming the high score manager — **120 min**  
+06/04/2018 — worked on programming the high score manager — **189 min**  
 
-running total:  760 minutes (12 hrs, 40 minutes)  
+running total:  829 minutes (13 hrs, 49 minutes)  
