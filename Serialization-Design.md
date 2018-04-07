@@ -3,7 +3,7 @@ Each save of the game will be in a separate text file named by the current time 
 The user will be able to select a file to load from based on the time stamp(name of the file).   
 
 The save file will contain only one line. Each WorldObject will be serialized on that one line. Each object will be separated by a colon. Each property of the object will be separated by a comma.   
-Basic format: { Object Type,property,property,property: }
+Basic format: { Object Type,property,property,property: }  
 Sample save line:  
 Ostrich,0,3,10,1.5,5,9:Egg,100,0,10,10:Pterodactyl,100,0,10,10:Buzzard,100,0,10,10:
 
