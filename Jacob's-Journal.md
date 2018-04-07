@@ -15,3 +15,4 @@
 | 4/6/18 | Some more setup for Player Behavior | 3:05 |
 | 4/7/18 | Added a factory for WorldObjects | 1:45 |
 | 4/7/18 | Started state machine for ostrich | 2:00 |
+| 4/7/18 | Worked on same state machine | 0:16 |
