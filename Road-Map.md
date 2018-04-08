@@ -8,7 +8,7 @@
 | Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting| In Progress |
-| Artwork | Required | Clayton Cockrell | In Progress |
+| Artwork | Required | Clayton Cockrell | Done |
 | Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | Sandeep Kattepogu | Not Started |
 | Cheat Mode | Required | Jacob Franklin | Not Started |
