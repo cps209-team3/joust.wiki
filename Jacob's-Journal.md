@@ -18,3 +18,4 @@
 | 4/7/18 | Worked on same state machine | 0:16 |
 | 4/7/18 | Fixed conflicts on Save-Load_Patch | 0:15 |
 | 4/7/18 | Worked on Ostrich update | 3:00 |
+| 4/8/18 | Setup input | 1:37 |
