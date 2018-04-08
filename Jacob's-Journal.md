@@ -17,3 +17,4 @@
 | 4/7/18 | Started state machine for ostrich | 2:00 |
 | 4/7/18 | Worked on same state machine | 0:16 |
 | 4/7/18 | Fixed conflicts on Save-Load_Patch | 0:15 |
+| 4/7/18 | Worked on Ostrich update | 3:00 |
