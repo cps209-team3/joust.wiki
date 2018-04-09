@@ -12,5 +12,6 @@
 06/04/2018 — worked on programming the high score manager — **249 min**  
 07/04/2018 — worked on programming the screens — **246 min**  
 08/04/2018 — fixed some issues due to not updating classes — **5 min**  
+09/04/2018 — fixed some issues due to not updating classes — **124 min**  
 
-running total:  1140 minutes (19 hrs, 00 minutes)  
+running total:  1264 minutes (21 hrs, 04 minutes)  
