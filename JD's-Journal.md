@@ -11,5 +11,6 @@
 | 4/1/18 | Serialization progress | 1:00 |
 | 4/2/18 | Finish Serialization design |1:00 |
 | 4/6/18 | Refined serialization unit tests | 1:00 |
-| 4/7/18 | Finished Load/Save logic and implemented almost all of the serialization and deserialization methods | 2:45 |  
+| 4/7/18 | Finished Load/Save logic and implemented almost all of the serialization and deserialization methods | 2:45 |
+| 4/9/18 | Serialization adjustments for additional properties. | 00:45 |   
 Total Time: 8.9 Hours
