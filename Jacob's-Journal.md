@@ -19,3 +19,4 @@
 | 4/7/18 | Fixed conflicts on Save-Load_Patch | 0:15 |
 | 4/7/18 | Worked on Ostrich update | 3:00 |
 | 4/8/18 | Setup input | 1:37 |
+| 4/9/18 | Got player controls working | 4:30 |
