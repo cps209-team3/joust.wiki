@@ -1,5 +1,5 @@
-20/03/2018 — talked a while; became afraid — **20 minutes**  
-21/03/2018 — created the overview part of the proposal — **10 minutes**  
+20/03/2018 — talked a while; became afraid — **20 min**  
+21/03/2018 — created the overview part of the proposal — **10 min**  
 21/03/2018 — listed out personal basic game req's for the team to edit for planning — **5 min**  
 27/03/2018 — worked on presentation and talked and planned out modeling — **50 min**  
 30/03/2018 — 2nd Team Meeting. Talked over specific game functions/formulas — **45 min**  
@@ -12,6 +12,6 @@
 06/04/2018 — worked on programming the high score manager — **249 min**  
 07/04/2018 — worked on programming the screens — **246 min**  
 08/04/2018 — fixed some issues due to not updating classes — **5 min**  
-09/04/2018 — fixed some issues due to not updating classes — **124 min**  
+09/04/2018 — worked on sound design — **124 min**  
 
-running total:  1264 minutes (**21 hrs, 04 minutes**)  
+running total:  **1264 min** (**21 hrs, 04 min**)  
