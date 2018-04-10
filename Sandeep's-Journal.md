@@ -1,4 +1,4 @@
-20/03/2018 — talked a while; became afraid — *20 minutes*  
+20/03/2018 — talked a while; became afraid — **20 minutes**  
 21/03/2018 — created the overview part of the proposal — **10 minutes**  
 21/03/2018 — listed out personal basic game req's for the team to edit for planning — **5 min**  
 27/03/2018 — worked on presentation and talked and planned out modeling — **50 min**  
