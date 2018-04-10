@@ -1,4 +1,4 @@
-| Date          | Tasks Accomplished | Time spent  | 26:43
+| Date          | Tasks Accomplished | Time spent  | 
 | ------------- |--------------------|-------------|
 | 3/20/18 | Initial Meeting | 0:30 |
 | 3/26/18 | Game Details section of Proposal wiki page. | 1:30 |
@@ -20,3 +20,5 @@
 | 4/7/18 | Worked on Ostrich update | 3:00 |
 | 4/8/18 | Setup input | 1:37 |
 | 4/9/18 | Got player controls working | 4:30 |
+
+26:43
