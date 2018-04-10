@@ -14,4 +14,4 @@
 08/04/2018 — fixed some issues due to not updating classes — **5 min**  
 09/04/2018 — worked on sound design — **124 min**  
 
-running total:  **1264 min** (**21 hrs, 04 min**)  
+running total:  **1204 min** (**20 hrs, 04 min**)  
