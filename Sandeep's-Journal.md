@@ -13,5 +13,6 @@
 07/04/2018 — worked on programming the screens — **246 min**  
 08/04/2018 — fixed some issues due to not updating classes — **5 min**  
 09/04/2018 — worked on sound design — **124 min**  
+09/04/2018 — worked on alpha documentation requirements — **30 min**  
 
-running total:  **1204 min** (**20 hrs, 04 min**)  
+running total:  **1234 min** (**20 hrs, 34 min**)  
