@@ -2,10 +2,9 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Base Map | Required | JD Efting | Not Started |
+| Base Map | Required | JD Efting | Done |
 | Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | Not Started |
-| Collision | Required | JD Efting | Not Started |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting| In Progress |
 | Artwork | Required | Clayton Cockrell | Done |
@@ -22,6 +21,7 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Networked Multiplayer | Optional | All | Not Started |
+| Collision | Required | JD Efting | Not Started |
 
 # Release Candidate
 
