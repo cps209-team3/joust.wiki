@@ -3,7 +3,6 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Base Map | Required | JD Efting | Done |
-| Save/Load | Required | JD Efting| Done |
 | Artwork | Required | Clayton Cockrell | Done |
 | Cheat Mode | Required | Jacob Franklin | Done |
 
