@@ -10,8 +10,6 @@
 | Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | Sandeep Kattepogu | Done |
 | Cheat Mode | Required | Jacob Franklin | Done |
-| Help Screen | Required | Sandeep Kattepogu | Done |
-| About Screen | Required | Sandeep Kattepogu | Done |
 | Level Progression | Required | Jacob Franklin | Not Started |
 
 # Beta
@@ -23,6 +21,8 @@
 | Sound Effects | Required | Sandeep Kattepogu | In Progress |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting| In Progress |
+| Help Screen | Required | Sandeep Kattepogu | In Progress |
+| About Screen | Required | Sandeep Kattepogu | In Progress |
 
 # Release Candidate
 
