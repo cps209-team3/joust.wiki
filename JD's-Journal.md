@@ -13,4 +13,5 @@
 | 4/6/18 | Refined serialization unit tests | 1:00 |
 | 4/7/18 | Finished Load/Save logic and implemented almost all of the serialization and deserialization methods | 2:45 |
 | 4/9/18 | Serialization adjustments for additional properties. | 00:45 |   
-||| Total: 9:40 |
+| 4/10/18 | Final touches, finished "base map" and all unit tests pass | 2:00 |
+||| Total: 11:40 |
