@@ -20,5 +20,4 @@
 | 4/7/18 | Worked on Ostrich update | 3:00 |
 | 4/8/18 | Setup input | 1:37 |
 | 4/9/18 | Got player controls working | 4:30 |
-
-26:43
+| 4/10/18 | Fixed conflicts and worked on alpha submission | 1:00 |
