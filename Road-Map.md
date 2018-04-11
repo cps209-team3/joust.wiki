@@ -8,7 +8,6 @@
 | Save/Load | Required | JD Efting| Done |
 | Artwork | Required | Clayton Cockrell | Done |
 | Animations | Required | Clayton Cockrell | Not Started |
-| Title Screen | Required | Sandeep Kattepogu | Done |
 | Cheat Mode | Required | Jacob Franklin | Done |
 | Level Progression | Required | Jacob Franklin | Not Started |
 
@@ -23,6 +22,7 @@
 | Save/Load | Required | JD Efting| In Progress |
 | Help Screen | Required | Sandeep Kattepogu | In Progress |
 | About Screen | Required | Sandeep Kattepogu | In Progress |
+| Title Screen | Required | Sandeep Kattepogu | Done |
 
 # Release Candidate
 
