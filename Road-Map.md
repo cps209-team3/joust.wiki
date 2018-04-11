@@ -5,7 +5,7 @@
 | Base Map | Required | JD Efting | Done |
 | Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | Not Started |
-| Save/Load | Required | JD Efting| In Progress |
+| Save/Load | Required | JD Efting| Done |
 | Artwork | Required | Clayton Cockrell | Done |
 | Animations | Required | Clayton Cockrell | Not Started |
 | Title Screen | Required | Sandeep Kattepogu | Done |
@@ -22,6 +22,7 @@
 | Collision | Required | JD Efting | Not Started |
 | Sound Effects | Required | Sandeep Kattepogu | In Progress |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
+| Save/Load | Required | JD Efting| In Progress |
 
 # Release Candidate
 
