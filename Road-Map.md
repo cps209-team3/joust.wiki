@@ -5,15 +5,13 @@
 | Base Map | Required | JD Efting | Done |
 | Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | Not Started |
-| High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting| In Progress |
 | Artwork | Required | Clayton Cockrell | Done |
 | Animations | Required | Clayton Cockrell | Not Started |
-| Title Screen | Required | Sandeep Kattepogu | Not Started |
-| Cheat Mode | Required | Jacob Franklin | Not Started |
-| Help Screen | Required | Sandeep Kattepogu | Not Started |
-| About Screen | Required | Sandeep Kattepogu | Not Started |
-| Sound Effects | Required | Sandeep Kattepogu | Not Started |
+| Title Screen | Required | Sandeep Kattepogu | Done |
+| Cheat Mode | Required | Jacob Franklin | Done |
+| Help Screen | Required | Sandeep Kattepogu | Done |
+| About Screen | Required | Sandeep Kattepogu | Done |
 | Level Progression | Required | Jacob Franklin | Not Started |
 
 # Beta
@@ -22,6 +20,8 @@
 |---------|------|-------------|--------|
 | Networked Multiplayer | Optional | All | Not Started |
 | Collision | Required | JD Efting | Not Started |
+| Sound Effects | Required | Sandeep Kattepogu | In Progress |
+| High Scores | Required | Sandeep Kattepogu | In Progress |
 
 # Release Candidate
 
