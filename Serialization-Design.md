@@ -9,7 +9,7 @@ Ostrich,0,3,10,1.5,5,9:Egg,100,0,10,10:Pterodactyl,100,0,10,10:Buzzard,100,0,10,
 
 Source Code Links:
 [Save/Load Methods and Unit tests]  
-https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
+https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameControllerTest.cs
 
 Unit Test Load File:  
 https://github.com/cps209-team3/joust/blob/master/Save%202018-4-2-5-32-00.txt
