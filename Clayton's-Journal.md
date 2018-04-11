@@ -7,3 +7,6 @@
 | 4/03 | Worked on sprites | 1 hr |
 | 4/06 | Finished sprites | 4 hrs |
 | 4/07 | Worked on Buzzard animation and AI | 6 hrs |
+| 4/08 | Finished Buzzard animation | 10 hrs |
+| 4/09 | Worked on Egg and Pterodactyl animation and AI | 8 hrs |
+| 4/10 | Finished Enemy animation and AI and fixed merging issues | 2 hrs |
