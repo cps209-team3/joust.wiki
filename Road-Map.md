@@ -3,13 +3,9 @@
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
 | Base Map | Required | JD Efting | Done |
-| Player Behavior | Required | Jacob Franklin | In Progress |
-| Enemy Behavior | Required | Clayton Cockrell | Not Started |
 | Save/Load | Required | JD Efting| Done |
 | Artwork | Required | Clayton Cockrell | Done |
-| Animations | Required | Clayton Cockrell | Not Started |
 | Cheat Mode | Required | Jacob Franklin | Done |
-| Level Progression | Required | Jacob Franklin | Not Started |
 
 # Beta
 
@@ -22,7 +18,11 @@
 | Save/Load | Required | JD Efting| In Progress |
 | Help Screen | Required | Sandeep Kattepogu | In Progress |
 | About Screen | Required | Sandeep Kattepogu | In Progress |
-| Title Screen | Required | Sandeep Kattepogu | Done |
+| Title Screen | Required | Sandeep Kattepogu | In Progress |
+| Player Behavior | Required | Jacob Franklin | In Progress |
+| Enemy Behavior | Required | Clayton Cockrell | Not Started |
+| Animations | Required | Clayton Cockrell | Not Started |
+| Level Progression | Required | Jacob Franklin | Not Started |
 
 # Release Candidate
 
