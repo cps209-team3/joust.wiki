@@ -7,7 +7,7 @@ Basic format: { Object Type,property,property,property: }
 Sample save line:  
 Ostrich,0,3,10,1.5,5,9:Egg,100,0,10,10:Pterodactyl,100,0,10,10:Buzzard,100,0,10,10:
 
-Source Code Links:
+Source Code Links:  
 [Save/Load Methods]  
 https://github.com/cps209-team3/joust/blob/master/JoustGame/JoustModel/GameController.cs
 
