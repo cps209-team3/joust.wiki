@@ -23,3 +23,4 @@
 | 4/10/18 | Fixed conflicts and worked on alpha submission | 1:00 |
 | 4/11/18 | Changes to enable future game loads | 0:30 |
 | 4/13/18 | Refined controls | 1:00 |
+| 4/14/18 | Refined controls | 2:20 |
