@@ -16,4 +16,5 @@
 | 4/10/18 | Final touches, finished "base map" and all unit tests pass | 2:00 |
 | 4/12/18 | Fixed Serialization unit tests | 00:45 |
 | 4/13/18 | Implemented "save" button, implemented "load" button functionality | 3:00 |
+| 4/14/18 | Fixed load button | 00:15 |
 ||| Total: 15:25 |
