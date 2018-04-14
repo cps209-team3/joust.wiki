@@ -14,5 +14,6 @@
 08/04/2018 — fixed some issues due to not updating classes — **5 min**  
 09/04/2018 — worked on sound design — **124 min**  
 09/04/2018 — worked on alpha documentation requirements — **30 min**  
+09/04/2018 — worked on suggested beta changes to HighScoreManager — **111 min**  
 
-running total:  **1234 min** (**20 hrs, 34 min**)  
+running total:  **1345 min** (**22 hrs, 25 min**)  
