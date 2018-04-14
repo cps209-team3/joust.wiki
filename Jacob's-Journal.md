@@ -22,5 +22,6 @@
 | 4/9/18 | Got player controls working | 4:30 |
 | 4/10/18 | Fixed conflicts and worked on alpha submission | 1:00 |
 | 4/11/18 | Changes to enable future game loads | 0:30 |
-| 4/13/18 | Refined controls | 1:00 |
-| 4/14/18 | Refined controls | 2:20 |
+| 4/12/18 | Refined controls | 1:00 |
+| 4/13/18 | Refined controls | 2:20 |
+| 4/14/18 | Added level progression | 1:00 |
