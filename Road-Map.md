@@ -4,7 +4,6 @@
 |---------|------|-------------|--------|
 | Base Map | Required | JD Efting | Done |
 | Artwork | Required | Clayton Cockrell | Done |
-| Cheat Mode | Required | Jacob Franklin | Done |
 
 # Beta
 
@@ -16,6 +15,7 @@
 | Animations | Required | Clayton Cockrell | In Progress |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting | In Progress |
+| Cheat Mode | Required | Jacob Franklin | Not Started |
 | Sound Effects | Required | Sandeep Kattepogu | In Progress |
 | Title Screen | Required | Sandeep Kattepogu | In Progress |
 | Help Screen | Required | Sandeep Kattepogu | In Progress |
