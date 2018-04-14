@@ -17,4 +17,5 @@
 | 4/12/18 | Fixed Serialization unit tests | 00:45 |
 | 4/13/18 | Implemented "save" button, implemented "load" button functionality | 3:00 |
 | 4/14/18 | Fixed load button | 00:15 |
-||| Total: 15:40 |
+| 4/14/18 | Fixed reference errors | 00:30 |
+||| Total: 16:10 |
