@@ -15,4 +15,5 @@
 | 4/9/18 | Serialization adjustments for additional properties. | 00:45 |   
 | 4/10/18 | Final touches, finished "base map" and all unit tests pass | 2:00 |
 | 4/12/18 | Fixed Serialization unit tests | 00:45 |
-||| Total: 12:25 |
+| 4/13/18 | Implemented "save" button, implemented "load" button functionality | 3:00 |
+||| Total: 15:25 |
