@@ -12,7 +12,7 @@
 | Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | In Progress |
 | Collision | Required | JD Efting | Not Started |
-| Animations | Required | Clayton Cockrell | In Progress |
+| Animations | Required | Clayton Cockrell | Done |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting | In Progress |
 | Cheat Mode | Required | Jacob Franklin | Not Started |
