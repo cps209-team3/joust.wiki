@@ -17,4 +17,4 @@
 09/04/2018 — worked on suggested beta changes to HighScoreManager — **111 min**  
 14/04/2018 — worked on screens & reorganized the code — **240 min**  
 
-running total:  **1585 min** (**27 hrs, 15 min**)  
+running total:  **1585 min** (**27 hrs, 25 min**)  
