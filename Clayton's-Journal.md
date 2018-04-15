@@ -10,3 +10,4 @@
 | 4/08 | Finished Buzzard animation | 8 hrs |
 | 4/09 | Worked on Egg and Pterodactyl animation and AI | 6 hrs |
 | 4/10 | Finished Enemy animation and AI and fixed merging issues | 2 hrs |
+| 4/14 | Worked out all animations. Redesigned state pattern for enemies. Worked on Pterodactyl behavior. | 7 hrs |
