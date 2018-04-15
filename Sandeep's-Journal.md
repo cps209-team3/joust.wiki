@@ -15,5 +15,6 @@
 09/04/2018 — worked on sound design — **124 min**  
 09/04/2018 — worked on alpha documentation requirements — **30 min**  
 09/04/2018 — worked on suggested beta changes to HighScoreManager — **111 min**  
+14/04/2018 — worked on suggested beta changes to HighScoreManager — **240 min**  
 
-running total:  **1345 min** (**22 hrs, 25 min**)  
+running total:  **1585 min** (**27 hrs, 15 min**)  
