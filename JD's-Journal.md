@@ -19,4 +19,5 @@
 | 4/14/18 | Fixed load button | 00:15 |
 | 4/14/18 | Fixed reference errors | 00:30 |
 | 4/14/18 | Added collision detection for all Entity objects | 2:00 |
-||| Total: 18:10 |
+| 4/15/18 | Refined collision detection | 1:30 |
+||| Total: 19:40 |
