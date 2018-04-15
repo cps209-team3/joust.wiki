@@ -18,4 +18,5 @@
 | 4/13/18 | Implemented "save" button, implemented "load" button functionality | 3:00 |
 | 4/14/18 | Fixed load button | 00:15 |
 | 4/14/18 | Fixed reference errors | 00:30 |
-||| Total: 16:10 |
+| 4/14/18 | Added collision detection for all Entity objects | 2:00 |
+||| Total: 18:10 |
