@@ -24,4 +24,4 @@
 | 4/11/18 | Changes to enable future game loads | 0:30 |
 | 4/12/18 | Refined controls | 1:00 |
 | 4/13/18 | Refined controls | 2:20 |
-| 4/14/18 | Added level progression | 1:05 |
+| 4/14/18 | Added level progression and cheat mode | 1:05 |
