@@ -20,4 +20,5 @@
 | 4/14/18 | Fixed reference errors | 00:30 |
 | 4/14/18 | Added collision detection for all Entity objects | 2:00 |
 | 4/15/18 | Refined collision detection | 1:30 |
-||| Total: 19:40 |
+| 4/15/18 | Ostrich now collides with all world objects. All enemies die once collided with | 1:00 |
+||| Total: 20:40 |
