@@ -16,5 +16,6 @@
 09/04/2018 — worked on alpha documentation requirements — **30 min**  
 09/04/2018 — worked on suggested beta changes to HighScoreManager — **111 min**  
 14/04/2018 — worked on screens & reorganized the code — **240 min**  
+15/04/2018 — worked on screens and dealt with crashing issues — **76 min**  
 
-running total:  **1585 min** (**26 hrs, 25 min**)  
+running total:  **1661 min** (**27 hrs, 41 min**)  
