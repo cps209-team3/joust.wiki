@@ -22,4 +22,5 @@
 | 4/15/18 | Refined collision detection | 1:30 |
 | 4/15/18 | Ostrich now collides with all world objects. All enemies die once collided with | 1:00 |
 | 4/16/18 | Collision fixes | 00:15 |
-||| Total: 20:55 |
+| 4/16/18 | More collision fixes | 1:00 |
+||| Total: 21:55 |
