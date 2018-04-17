@@ -27,3 +27,4 @@
 | 4/14/18 | Added level progression and cheat mode | 1:05 |
 | 4/15/18 | Add gravity to left/right movement while falling | 0:10 |
 | 4/16/18 | Level progression and gameplay bug fixes | 1:25 |
+| 4/16/18 | Bug fixes | 0:15 |
