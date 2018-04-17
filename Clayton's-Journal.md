@@ -12,3 +12,4 @@
 | 4/10 | Finished Enemy animation and AI and fixed merging issues | 2 hrs |
 | 4/14 | Worked out all animations. Redesigned state pattern for enemies. Worked on Pterodactyl behavior. | 7 hrs |
 | 4/15 | Finished Pterodactyl issues and Ostrich issues | 3 hrs |
+| 4/16 | Worked out egg problems after collision updates and collecting eggs | 2 hrs |
