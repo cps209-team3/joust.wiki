@@ -11,10 +11,8 @@
 |---------|------|-------------|--------|
 | Player Behavior | Required | Jacob Franklin | In Progress |
 | Enemy Behavior | Required | Clayton Cockrell | Done |
-| Collision | Required | JD Efting | Not Started |
 | Animations | Required | Clayton Cockrell | Done |
 | High Scores | Required | Sandeep Kattepogu | In Progress |
-| Save/Load | Required | JD Efting | In Progress |
 | Cheat Mode | Required | Jacob Franklin | Not Started |
 | Sound Effects | Required | Sandeep Kattepogu | In Progress |
 | Title Screen | Required | Sandeep Kattepogu | In Progress |
@@ -28,3 +26,5 @@
 |---------|------|-------------|--------|
 | Networked Multiplayer | Jacob Franklin, JD Efting | All | Not Started |
 | Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | Not Started |
+| Save/Load | Required | JD Efting | In Progress |
+| Collision | Required | JD Efting | In Progress |
