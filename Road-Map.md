@@ -9,17 +9,17 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Player Behavior | Required | Jacob Franklin | In Progress |
+| Player Behavior | Required | Jacob Franklin | Done |
 | Enemy Behavior | Required | Clayton Cockrell | Done |
 | Simple Collision | Required | JD Efting | Done |
 | Animations | Required | Clayton Cockrell | Done |
-| High Scores | Required | Sandeep Kattepogu | In Progress |
-| Cheat Mode | Required | Jacob Franklin | Not Started |
-| Sound Effects | Required | Sandeep Kattepogu | In Progress |
-| Title Screen | Required | Sandeep Kattepogu | In Progress |
-| Help Screen | Required | Sandeep Kattepogu | In Progress |
-| About Screen | Required | Sandeep Kattepogu | In Progress |
-| Level Progression | Required | Jacob Franklin | Not Started |
+| High Scores | Required | Sandeep Kattepogu | Done |
+| Cheat Mode | Required | Jacob Franklin | Done |
+| Sound Effects | Required | Sandeep Kattepogu | Done |
+| Title Screen | Required | Sandeep Kattepogu | Done |
+| Help Screen | Required | Sandeep Kattepogu | Done |
+| About Screen | Required | Sandeep Kattepogu | Done |
+| Level Progression | Required | Jacob Franklin | Done |
 
 # Release Candidate
 
