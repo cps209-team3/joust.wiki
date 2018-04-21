@@ -28,4 +28,4 @@
 | Networked Multiplayer | Required | Jacob Franklin, JD Efting| Not Started |
 | Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting | In Progress |
-| Advanced Collision | Required | JD Efting | Not started |
+| Advanced Collision | Required | JD Efting | Finished |
