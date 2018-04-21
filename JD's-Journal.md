@@ -28,4 +28,5 @@
 | 4/20/18 | Efforts to improve collision | 2:30 |
 | 4/21/18 | gravity works but more stand state bugs | 1:00 |
 | 4/21/18 | fixed collision bugs, esc menu, multiplayer foundation | 3:30 |
-||| Total: 30:40 |
+| 4/21/18 | save/load refinements | 2:00 |
+||| Total: 32:40 |
