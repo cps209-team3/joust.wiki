@@ -27,4 +27,5 @@
 | 4/16/18 | Last minute beta release efforts | 0:45 |
 | 4/20/18 | Efforts to improve collision | 2:30 |
 | 4/21/18 | gravity works but more stand state bugs | 1:00 |
-||| Total: 27:10 |
+| 4/21/18 | fixed collision bugs, esc menu, multiplayer foundation | 3:30 |
+||| Total: 30:40 |
