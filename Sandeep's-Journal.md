@@ -20,5 +20,6 @@
 16/04/2018 — worked on various fixes and tasks for the beta — **71 min**  
 18-19/04/2018 — worked on level designer — **159 min**  
 19/04/2018 — worked on level designer — **42 min**  
+20/04/2018 — worked on level designer — **198 min**  
 
-running total:  **1933 min** (**32 hrs, 13 min**)  
+running total:  **2130 min** (**35 hrs, 30 min**)  
