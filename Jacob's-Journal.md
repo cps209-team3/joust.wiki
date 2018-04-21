@@ -28,3 +28,4 @@
 | 4/15/18 | Add gravity to left/right movement while falling | 0:10 |
 | 4/16/18 | Level progression and gameplay bug fixes | 1:25 |
 | 4/16/18 | Bug fixes | 0:25 |
+| 4/20/18 | Ostrich spawn and game over | 1:30 |
