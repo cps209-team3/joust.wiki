@@ -25,4 +25,5 @@
 | 4/16/18 | More collision fixes | 1:00 |
 | 4/16/18 | Collision refinements | 1:00 |
 | 4/16/18 | Last minute beta release efforts | 0:45 |
-||| Total: 23:40 |
+| 4/20/18 | Efforts to improve collision | 2:30 |
+||| Total: 26:10 |
