@@ -26,4 +26,5 @@
 | 4/16/18 | Collision refinements | 1:00 |
 | 4/16/18 | Last minute beta release efforts | 0:45 |
 | 4/20/18 | Efforts to improve collision | 2:30 |
-||| Total: 26:10 |
+| 4/21/18 | gravity works but more stand state bugs | 1:00 |
+||| Total: 27:10 |
