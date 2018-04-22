@@ -1,4 +1,4 @@
-| Date          | Tasks Accomplished | Time spent  | 41:42
+| Date          | Tasks Accomplished | Time spent  |
 | ------------- |--------------------|-------------|
 | 3/20/18 | Initial Meeting | 0:30 |
 | 3/26/18 | Game Details section of Proposal wiki page. | 1:30 |
@@ -30,3 +30,4 @@
 | 4/16/18 | Bug fixes | 0:25 |
 | 4/20/18 | Ostrich spawn and game over | 1:30 |
 | 4/21/18 | Multiplayer setup, collision bug fixes | 3:30 |
+41:42
