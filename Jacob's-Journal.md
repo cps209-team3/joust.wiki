@@ -1,4 +1,4 @@
-| Date          | Tasks Accomplished | Time spent  | 
+| Date          | Tasks Accomplished | Time spent  | 41:42
 | ------------- |--------------------|-------------|
 | 3/20/18 | Initial Meeting | 0:30 |
 | 3/26/18 | Game Details section of Proposal wiki page. | 1:30 |
