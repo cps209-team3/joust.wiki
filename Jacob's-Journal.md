@@ -29,3 +29,4 @@
 | 4/16/18 | Level progression and gameplay bug fixes | 1:25 |
 | 4/16/18 | Bug fixes | 0:25 |
 | 4/20/18 | Ostrich spawn and game over | 1:30 |
+| 4/21/18 | Multiplayer setup, collision bug fixes | 3:30 |
