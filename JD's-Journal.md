@@ -29,4 +29,5 @@
 | 4/21/18 | gravity works but more stand state bugs | 1:00 |
 | 4/21/18 | fixed collision bugs, esc menu, multiplayer foundation | 3:30 |
 | 4/21/18 | save/load refinements | 2:00 |
-||| Total: 32:40 |
+| 4/21/18 | save/load integrated into single_screen and esc_menu | 00:30 |
+||| Total: 33:10 |
