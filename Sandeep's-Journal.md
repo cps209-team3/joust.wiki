@@ -22,5 +22,6 @@
 19/04/2018 — worked on level designer — **42 min**  
 20/04/2018 — worked on level designer — **198 min**  
 21/04/2018 — worked on level designer — **240 min**  
+23/04/2018 — worked on level designer — **32 min**  
 
-running total:  **2370 min** (**39 hrs, 30 min**)  
+running total:  **2402 min** (**40 hrs, 02 min**)  
