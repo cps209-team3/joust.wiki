@@ -30,4 +30,5 @@
 | 4/21/18 | fixed collision bugs, esc menu, multiplayer foundation | 3:30 |
 | 4/21/18 | save/load refinements | 2:00 |
 | 4/21/18 | save/load integrated into single_screen and esc_menu | 00:30 |
-||| Total: 33:10 |
+| 4/23/18 | Wasted efforts on multiplayer | 4:00 |
+||| Total: 37:10 |
