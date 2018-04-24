@@ -33,4 +33,5 @@
 | 4/21/18 | Multiplayer setup | 4:20 |
 | 4/22/18 | Multiplayer setup finished | 2:00 |
 | 4/23/18 | Conflicts fixes | 1:00 |
-49:02
+| 4/23/18 | Floating score | 0:50 |
+49:52
