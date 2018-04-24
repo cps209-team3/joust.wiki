@@ -27,5 +27,5 @@
 |---------|------|-------------|--------|
 | Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | In Progress |
 | Save/Load | Required | JD Efting | Bugged |
-| Esc Menu | Required | JD Efting | Done
+| Esc Menu | Required | JD Efting | Done |
 | Advanced Collision | Required | JD Efting | Done |
