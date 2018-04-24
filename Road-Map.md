@@ -25,7 +25,6 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Networked Multiplayer | Required | Jacob Franklin, JD Efting| Not Started |
 | Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | In Progress |
-| Save/Load | Required | JD Efting | In Progress |
+| Save/Load | Required | JD Efting | Bugged |
 | Advanced Collision | Required | JD Efting | Finished |
