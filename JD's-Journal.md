@@ -34,4 +34,5 @@
 | 4/23/18 | Debugging before RC| 2:00 |
 | 4/24/18 | Bug fixes | 1:00 |
 | 4/24/18 | Bug fixes, started comments | 1:00 |
-||| Total: 41:10 |
+| 4/25/18 | Bug fixes, and comments. | 1:30 |
+||| Total: 42:40 |
