@@ -32,4 +32,5 @@
 | 4/21/18 | save/load integrated into single_screen and esc_menu | 00:30 |
 | 4/23/18 | Wasted efforts on multiplayer | 4:00 |
 | 4/23/18 | Debugging before RC| 2:00 |
-||| Total: 39:10 |
+| 4/24/18 | Bug fixes | 1:00 |
+||| Total: 40:10 |
