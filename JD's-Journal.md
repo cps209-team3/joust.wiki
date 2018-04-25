@@ -33,4 +33,5 @@
 | 4/23/18 | Wasted efforts on multiplayer | 4:00 |
 | 4/23/18 | Debugging before RC| 2:00 |
 | 4/24/18 | Bug fixes | 1:00 |
-||| Total: 40:10 |
+| 4/24/18 | Bug fixes, started comments | 1:00 |
+||| Total: 41:10 |
