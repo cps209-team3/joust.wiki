@@ -34,7 +34,7 @@ However, the evil Un still has his evil lackeys (all named Mik) flying about on 
 In Joust, you control an ostrich mounted by a knight holding a lance. The goal is to survive waves of enemies and earn as many points as possible by defeating all enemies. You defeat an enemy when your lance is higher than your opponent's lance when you collide with that enemy. However, if your lance is beneath your opponent's lance, you will be defeated.
 
 ### Player Lives
-Players start with three lives. For every 10,000 points a player earns, that player will receive another life. When a player is defeated, that player will lose one life and re-spawn at a random spawn platform.
+Players start with three lives. When a player is defeated, that player will lose one life and re-spawn at a random spawn platform.
 
 ### Level Design
 Each level will contain a base platform at the bottom of the screen. On either side of the base platform is a lava pit that consumes any bird or egg it touches. There will be several smaller platforms above the base platform. The base platform and about half of the other platforms will be spawn platforms. Birds can land on the platforms and walk on them.
@@ -57,19 +57,17 @@ Each ostrich can move left, right, and up. Due to gravity, the ostrich will have
 * Down - Gravity
 
 ### Scoring
-The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, killing another ostrich and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. 
+The points are obtained by collecting eggs, killing a buzzard, or killing a pterodactyl. The score will display at the bottom of the screen. 
 
 * Eggs - 250 points
 * Buzzard - 500 points
 * Pterodactyl - 1000 points
-* Ostrich - 2000 points
-* Wave Completion - 200 points
 
 A player's total points can be found with this formula:
-wavesCompleted * 200 + ostrichesDefeated * 2000 + pterodactylsDefeated * 1000 + buzzardsDefeated * 500 + oneMultiplierEggs + twoMultiplierEggs * 2 + threeMultiplierEggs * 3 + fourMultiplierEggs * 4
+(eggsCollected * 250) + (buzzardsMurdered * 500) + (pterodactylsMassacred * 1000)
 
 ### Level Progression
-Joust progressively gets harder as the player completes more waves. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 (unless they select another difficulty) and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0. Every fifth wave will be an egg wave. Egg waves have no enemies and only contain a large amount of eggs for players to collect. Pterodactyls will start to spawn after the first egg wave.
+Joust progressively gets harder as the player completes more waves. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 (unless they select another difficulty) and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0.
 
 ### Title Screen
 The first screen seen by players when they load the game will be the title screen. The title screen will have five buttons. The first button will take the player to the single player screen. The second will display the help screen. The third button will show the about screen. The fourth button will go to the high score screen. The fifth button will go to the level designer. Every screen except the title screen will have a button at the bottom that will take the player to the previous screen.
