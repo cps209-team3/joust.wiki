@@ -35,4 +35,5 @@
 | 4/24/18 | Bug fixes | 1:00 |
 | 4/24/18 | Bug fixes, started comments | 1:00 |
 | 4/25/18 | Bug fixes, and comments. | 1:30 |
-||| Total: 42:40 |
+| 4/25/18 | Final bug fixes and comments for Final Release | 3:00 |
+||| Total: 45:40 |
