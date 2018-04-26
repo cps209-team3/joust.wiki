@@ -15,5 +15,5 @@
 | 4/16 | Worked out egg problems after collision updates and collecting eggs | 2 hrs |
 | 4/21-23 | Level Designer, Respawning, Fixes | 6 hrs |
 | 4/25 | Respawn Platform fixes and comments | 45 mins |
--
+=====
 | | Total | 50 hrs |
