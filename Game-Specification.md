@@ -101,8 +101,14 @@ This screen will credit the programmers who worked on the game and list the stor
 ### High Score Screen
 This screen lists the high scores on file in order.
 
+### Level Designer Screen
+This screen contains the level designer. Buttons place controls in the top right corner after which the user can place them on the given gray space to design a level. Controls can be deleted and after the user is done, he can exit the designer or save it to play on later.
+
 ### Cheat Mode
 When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
+
+### Custom Stages Mode
+In custom stages mode, the player does not have the ability to save and load. This is a bonus mode created as an simply as an endurance test.
 
 ### Artificial Intelligence
 Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default, moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly.
