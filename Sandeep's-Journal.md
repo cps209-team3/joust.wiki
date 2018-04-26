@@ -25,5 +25,6 @@
 23/04/2018 — worked on level designer — **32 min**  
 23/04/2018 — worked on level designer — **137 min**  
 24/04/2018 — worked on in-game scoring/high scores/HUD — **100 min**  
+25/04/2018 — worked on in-game scoring/high scores/comments — **113 min**  
 
-running total:  **2639 min** (**43 hrs, 59 min**)  
+running total:  **2752 min** (**45 hrs, 52 min**)  
