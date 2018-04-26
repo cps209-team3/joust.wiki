@@ -29,3 +29,10 @@
 | Save/Load | Required | JD Efting | Done |
 | Esc Menu | Required | JD Efting | Done |
 | Advanced Collision | Required | JD Efting | Done |
+
+# Final Release
+
+| Feature | Type | Assignee(s) | Status |
+|---------|------|-------------|--------|
+| Bug Fixes | Required | JD Efting | Partially done |
+| Comments | Required | JD & Sandeep | Done |
