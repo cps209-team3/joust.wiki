@@ -45,9 +45,6 @@ When a buzzard dies, it will drop an egg from its last location with its last sp
 ### Single Player
 In single player mode, the game will run on the local computer (Internet connectivity is not required for single player).
 
-### Multiplayer
-Multiplayer will require internet connectivity. Up to ten players can connect to a single server simultaneously and compete with each other for survival and points. After every wave of multiplayer mode, the highest three scores for the current game will be shown to all players.
-
 ### Heads Up Display
 The HUD (Heads Up Display) will be shown on the base platform for each player. It will show the players current score and number of lives.
 
@@ -60,9 +57,9 @@ Each ostrich can move left, right, and up. Due to gravity, the ostrich will have
 * Down - Gravity
 
 ### Scoring
-The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, killing another ostrich and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. When two eggs are collected within five seconds of each other, an egg point multiplier, which is initially set to one, is increased by one and applied to the last egg collected. This multiplier can increase multiple times, but will never surpass four. After five seconds pass without an egg being collected, the multiplier resets to one. 
+The points are obtained by collecting eggs, killing a buzzard, killing a pterodactyl, killing another ostrich and surviving a stage. Every 10,000 points will result in the player receiving an extra life. The score will display at the bottom of the screen. 
 
-* Eggs - 250 points * eggPointMultiplier
+* Eggs - 250 points
 * Buzzard - 500 points
 * Pterodactyl - 1000 points
 * Ostrich - 2000 points
@@ -75,28 +72,34 @@ wavesCompleted * 200 + ostrichesDefeated * 2000 + pterodactylsDefeated * 1000 + 
 Joust progressively gets harder as the player completes more waves. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 (unless they select another difficulty) and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0. Every fifth wave will be an egg wave. Egg waves have no enemies and only contain a large amount of eggs for players to collect. Pterodactyls will start to spawn after the first egg wave.
 
 ### Title Screen
-The first screen seen by players when they load the game will be the title screen. The title screen will have four buttons. The first button will take the player to the single player screen. The second will lead to the multiplayer screen. The third will display the help screen. The last button will show the about screen. Every screen except the title screen will have a button in the bottom left corner that will take the player to the previous screen.
+The first screen seen by players when they load the game will be the title screen. The title screen will have five buttons. The first button will take the player to the single player screen. The second will display the help screen. The third button will show the about screen. The fourth button will go to the high score screen. The fifth button will go to the level designer. Every screen except the title screen will have a button at the bottom that will take the player to the previous screen.
 
 ### Single Player Screen
-The single player screen will have a button to show the load game screen, and another button to display the single player start game screen.
+The single player screen will have a button to start a new game, a saves area to start from a save file, a button that goes to the custom stages screen, a button to turn off and on cheat mode, and a textbox to set difficulty.
 
-### Load Game Screen
-The load game screen has a list of previously saved games. Once a saved game is selected, the player can click on the load button in the bottom right corner of the screen. This button takes the player to the single player start game screen.
-
-### Single Player Start Game Screen
-The single player start game screen has a start game button and a cheat mode toggle switch. The cheat switch turns cheat mode on and off. There will also be a difficulty text box for the user to enter the stage he wishes to start at. The difficulty is set to 0 by default. The start game button will take the player to the game itself. The game will either be a new game or a loaded game, depending on what the user selected. Loaded games will start after a three second countdown to allow the user to orient himself.
-
-### Multiplayer Screen
-The multiplayer screen will have a text box for the user to enter the IP address of the server he wishes to connect to. Once the IP has been entered, the player can click the connect button to connect to the server. If there is already a game in progress on the server or the server is offline, the user will not be able to join. Otherwise, the player will join the server and the multiplayer start game screen will be displayed. 
+### Custom Stage Screen
+This screen has a listbox of buttons that start new games in the listed custom stages.
 
 ### Multiplayer Start Game Screen
 The first player to join the server will be the host. The multiplayer start game screen will display a cheat mode toggle switch and a start game button to the host only. The host can also choose what difficulty to start the game at with a text box. Non-hosts can leave the server or wait for the host to start the game. The start game button will take each player on the server to the game itself.
 
 ### Help Screen
-This screen will have a slideshow that shows helpful information to inform the player about how to play and win the game. There will be a button to show the previous slide and one to show the next slide.
+This screen will have a slideshow that shows helpful information to inform the player about how to play and win the game. There will be a buttons leading to the progression screen, player/controls screen, enemies screen, and scoring screen.
+
+### Progression Screen
+Contains info about game progression.
+
+### Player/Controls Screen
+Contains info about the player ostrich and explains how to play.
+
+### Enemies Screen
+Contains buttons that lead to screens of info for buzzards, eggs, and pterodactyls.
 
 ### About Screen
-This screen will credit the programmers who worked on the game.
+This screen will credit the programmers who worked on the game and list the story.
+
+### High Score Screen
+This screen lists the high scores on file in order.
 
 ### Cheat Mode
 When cheat mode is on, no ostrich (player) can die. If an ostrich collides with another bird and its lance is lower than the other's lance, the will simply collide as if their lances had been at the same height. Ostriches will also bounce off the lava instead of dying.
@@ -105,4 +108,4 @@ When cheat mode is on, no ostrich (player) can die. If an ostrich collides with 
 Buzzards and Pterodactyls will be given some artificial intelligence. They will hover by default, moving in the same direction. They may, randomly, change direction or fly up or down. Pterodactyls, when close to the player, will charge at him quickly.
 
 ### Technical Description
-The game will be available to Windows machines. It is under discussion what cross-platform machines will also be able to run the game.
+The game will be available to Windows machines.
