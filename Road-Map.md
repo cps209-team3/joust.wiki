@@ -25,7 +25,7 @@
 
 | Feature | Type | Assignee(s) | Status |
 |---------|------|-------------|--------|
-| Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | In Progress |
-| Save/Load | Required | JD Efting | Bugged |
+| Level Designer | Optional | Clayton Cockrell, Sandeep Kattepogu | Done |
+| Save/Load | Required | JD Efting | bugged? |
 | Esc Menu | Required | JD Efting | Done |
 | Advanced Collision | Required | JD Efting | Done |
